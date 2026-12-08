@@ -1,0 +1,14 @@
+# Liste de mes skills
+# Format : depot | skill1 skill2 ...   (laisser vide apres | pour installer tout le depot)
+# Mettre un # devant une ligne pour la desactiver.
+
+jalaalrd/anti-ai-slop-writing | anti-ai-slop-writing
+rwcod/anti-ai-slop-ui         | anti-ai-slop-ui
+coreyhaines31/marketingskills | seo-audit ai-seo content-strategy pricing-strategy
+anthropics/skills             | canvas-design
+blader/humanizer              |
+vercel-labs/skills            | find-skills
+
+# Video : a activer seulement si tu fais du montage (video-use est marque a risque eleve)
+# browser-use/video-use       |
+# TODO-depot/video-lens       | video-lens
